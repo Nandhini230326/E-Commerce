@@ -1,0 +1,188 @@
+{
+    "slider": [
+        {
+            "id": 0,
+            "url": "https://assets.myntassets.com/f_webp,w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/7/25/9be788ff-39a4-4214-99d0-fc97505aae5a1658752545685-USPA_Desk_Banner.jpg"
+        },
+        {
+            "id": 1,
+            "url": "https://assets.myntassets.com/f_webp,w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/7/25/179e278f-77ee-44c2-bf39-9f00b0cd08e01658752429301-Handbags_Desk.jpg"
+        },
+        {
+            "id": 2,
+            "url": "https://assets.myntassets.com/f_webp,w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/6/27/53b4daed-cd2c-4111-86c5-14f737eceb351656325318973-Handbags_Desk.jpg"
+        },
+        {
+            "id": 3,
+            "url": "https://assets.myntassets.com/f_webp,w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/5/31/4031994d-9092-4aa7-aea1-f52f2ae5194f1654006594976-Activewear_DK.jpg"
+        }
+    ],
+    "categories": {
+        "row1": [
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/0dedd7c2-6c01-4ab0-a907-8928e56066d41690787339184-Shop-By-Category_HP-4_02.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/bfab4827-0ea6-4a5b-8b8d-167d497ae78e1690787339167-Shop-By-Category_HP-4_03.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/c61cfcfb-749f-4d8e-a318-0ea8f8705a1c1690787339442-Shop-By-Category_HP-4_04.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/a50c2dec-c5bc-46f3-b754-294fb46c61971690787339077-Shop-By-Category_HP-4_05.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/da4059bf-14f1-4928-b5b9-be8719887b8e1690787339149-Shop-By-Category_HP-4_06.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/3a804edc-ce57-4eb5-bb6a-493d458973661690787338896-Shop-By-Category_HP-4_07.jpg"
+        ],
+        "row2": [
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/84870fc6-4805-41a4-b9eb-a8d7adb6c0d21690787339128-Shop-By-Category_HP-4_08.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/069d06bc-1b75-43f4-b8d1-1ec46193eb021690787339028-Shop-By-Category_HP-4_09.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/19755254-9c13-40a3-9cab-2bb9714391ab1690787339274-Shop-By-Category_HP-4_10.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/dd262b36-3a75-464a-97b5-235984080d851690787338916-Shop-By-Category_HP-4_11.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/d26e5ed5-d846-4692-88a5-54ab7d79203b1690787339203-Shop-By-Category_HP-4_12.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/dd3d6118-cd57-4e73-a4a4-e7f8a6bfde7b1690787339093-Shop-By-Category_HP-4_13.jpg"
+           
+        ],
+        "row3": [
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/babe0d1a-b7fe-4b36-8a98-b275523963721690787339222-Shop-By-Category_HP-4_14.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/3c2095db-905a-4346-9712-2fac7bcbbbd71690787339011-Shop-By-Category_HP-4_15.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/c1c8027f-1a22-4a0b-8be2-848edab298cf1690787339044-Shop-By-Category_HP-4_16.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/278917b5-1658-4c2c-b122-f623b1d909701690787339290-Shop-By-Category_HP-4_17.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/278917b5-1658-4c2c-b122-f623b1d909701690787339290-Shop-By-Category_HP-4_17.jpg",
+            "https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2023/7/31/6c53770e-b7b2-466a-b36e-a0b2bff1a7591690787339109-Shop-By-Category_HP-4_18.jpg"
+        ]
+    },
+    "products": [
+        {
+            "id": 1,
+            "name": "Men Slim Fit Casual Shirt",
+            "brand": "Roadster",
+            "price": 899,
+            "discount": 40,
+            "category": "men",
+            "rating": 4.3,
+            "image": "https://i.pinimg.com/originals/6b/ca/cf/6bcacff866710545b31ebe5841a2721b.png"
+        },
+        {
+            "id": 2,
+            "name": "Women Relaxed Fit Hoodie",
+            "brand": "H&M",
+            "price": 1499,
+            "discount": 25,
+            "category": "women",
+            "rating": 4.2,
+            "image": "https://www.jiomart.com/images/product/500x630/443027997_wine/women-relaxed-fit-hoodie-model-443027997_wine-0-202312141709.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Men Running Shoes",
+            "brand": "Puma",
+            "price": 2499,
+            "discount": 50,
+            "category": "men",
+            "rating": 4.5,
+            "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop"
+        },
+        {
+            "id": 4,
+            "name": "Women Casual Dress",
+            "brand": "Mango",
+            "price": 1749,
+            "discount": 30,
+            "category": "women",
+            "rating": 4.4,
+            "image": "https://img.kwcdn.com/product/1d14c6c1524/97cce5d5-965f-4ae1-ad49-9c5f0cbf34b6_1339x1785.jpeg.a.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Kids Sports Jacket",
+            "brand": "HRX Kids",
+            "price": 1199,
+            "discount": 40,
+            "category": "kids",
+            "rating": 4.1,
+            "image": "https://i.etsystatic.com/10901505/r/il/258f20/2439462838/il_1588xN.2439462838_se9h.jpg"
+        },
+        {
+            "id": 6,
+            "name": "Women Handbag",
+            "brand": "Caprese",
+            "price": 1438,
+            "discount": 55,
+            "category": "women",
+            "rating": 4.3,
+            "image": "https://pngimg.com/uploads/women_bag/women_bag_PNG6410.png"
+        },
+        {
+            "id": 7,
+            "name": "Men Denim Jacket",
+            "brand": "Levis",
+            "price": 2924,
+            "discount": 35,
+            "category": "men",
+            "rating": 4.6,
+            "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&auto=format&fit=crop"
+        },
+        {
+            "id": 8,
+            "name": "Women Running Shoes",
+            "brand": "Nike",
+            "price": 5599,
+            "discount": 30,
+            "category": "women",
+            "rating": 4.7,
+            "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&auto=format&fit=crop"
+        },
+        {
+            "id": 9,
+            "name": "Kids Sneakers",
+            "brand": "Adidas Kids",
+            "price": 2199,
+            "discount": 45,
+            "category": "kids",
+            "rating": 4.4,
+            "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8M3x8c2hvZXN8ZW58MHx8MHx8&w=1000&q=80"
+        },
+        {
+            "id": 10,
+            "name": "Women Necklace Set",
+            "brand": "Jewels Galaxy",
+            "price": 519,
+            "discount": 60,
+            "category": "women",
+            "rating": 4.3,
+            "image": "https://content-pravins.sparkstone.co.uk/13/3/images/catalog/i/xxl_50231-K704802.jpg"
+        },
+        {
+            "id": 11,
+            "name": "Men Analog Watch",
+            "brand": "Fossil",
+            "price": 4599,
+            "discount": 35,
+            "category": "men",
+            "rating": 4.6,
+            "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=500&auto=format&fit=crop"
+        },
+        {
+            "id": 12,
+            "name": "Women Sunglasses",
+            "brand": "Ray-Ban",
+            "price": 2499,
+            "discount": 20,
+            "category": "women",
+            "rating": 4.5,
+            "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=500&auto=format&fit=crop"
+        }
+    ],
+    "icons": [
+        {
+            "id": 1,
+            "name": "Wishlist",
+            "icon": "❤️"
+        },
+        {
+            "id": 2,
+            "name": "Cart",
+            "icon": "🛒"
+        },
+        {
+            "id": 3,
+            "name": "Profile",
+            "icon": "👤"
+        }
+    ],
+    "wishlist": [],
+    "cart": []
+}
